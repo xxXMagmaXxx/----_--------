@@ -1,0 +1,16 @@
+/* Map labels and controls remain readable in the classroom and on phones. */
+.skip-link{left:24px}
+.map-tools button,.map-zoom button,.places-button{box-shadow:none}
+.tool-icon{width:18px;height:18px;vertical-align:-4px;margin-right:2px}
+.assignment{padding-top:19px}.team-heading{margin:18px 0}.team-heading p{font-size:15px}
+#mission-panel{margin-top:16px}.steps{gap:10px}.mission-objective{margin-bottom:16px}
+@media(max-width:760px){
+ .day{font-size:14px;min-width:42px}.day-month{font-size:12px}
+ .map-tools button{font-size:14px;min-height:44px}
+ .map-tools{max-width:calc(100% - 65px)}
+ .map-zoom button{min-width:44px;min-height:44px}
+ .map-message{top:116px}
+ .map-caption p{font-size:12px;line-height:1.35}.legend{font-size:12px}
+ .map-heading,.places-button{bottom:116px}.places-button{font-size:13px;min-height:44px}
+ .north-mark{bottom:170px}
+}
